@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { useSession } from '@/lib/session'
 import Taskbar from '@/components/Taskbar'
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amendments';
 
 export default function TokenPage() {
   const { data: session } = useSession()
@@ -18,6 +19,7 @@ export default function TokenPage() {
       
       <div className="token-page">
         <div className="token-container">
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
           {/* Hero Section */}
           <section className="token-hero">
             <h1><span style={{color: '#ffffff'}}>The</span> Bitcoin Drive <span style={{color: '#ffffff'}}>Token</span></h1>
@@ -68,11 +70,11 @@ export default function TokenPage() {
                   who contribute meaningful code that gets merged into production
                 </li>
                 <li>
-                  <strong>Revenue Sharing:</strong> The Bitcoin Corporation LTD intends to distribute 
-                  dividends to token holders from storage subscription revenues and platform fees
+                  <del><strong>Revenue Sharing:</strong> The Bitcoin Corporation LTD intends to distribute 
+                  dividends to token holders from storage subscription revenues and platform fees</del> <AmendmentMark n={1} />
                 </li>
                 <li>
-                  <strong>Contribution = Ownership:</strong> Build value, receive tokens, share in success
+                  <del><strong>Contribution = Ownership:</strong> Build value, receive tokens, share in success</del> <AmendmentMark n={1} />
                 </li>
                 <li>
                   <strong>Transparent Allocation:</strong> All token grants are recorded on-chain via BSV
@@ -96,8 +98,8 @@ export default function TokenPage() {
                   capital raising. $BDRIVE tokens are rewards for contribution, not investment instruments
                 </li>
                 <li>
-                  <strong>Future Equity:</strong> The Bitcoin Corporation LTD may incorporate and offer 
-                  regulated equity shares separately from the token system
+                  <del><strong>Future Equity:</strong> The Bitcoin Corporation LTD may incorporate and offer 
+                  regulated equity shares separately from the token system</del> <AmendmentMark n={2} />
                 </li>
               </ul>
             </div>
@@ -166,8 +168,8 @@ export default function TokenPage() {
                     <p className="price">2.5% fee</p>
                   </div>
                   <div className="stream featured">
-                    <h4>Share Trading</h4>
-                    <p>Secondary market for file shares</p>
+                    <del><h4>Share Trading</h4>
+                    <p>Secondary market for file shares</p></del> <AmendmentMark n={3} />
                     <p className="price">1.5% fee</p>
                   </div>
                   <div className="stream">
@@ -190,7 +192,7 @@ export default function TokenPage() {
                     <span className="arrow">→</span>
                   </div>
                   <div className="flow-item">
-                    <span>Dividends to $BDRIVE holders</span>
+                    <del><span>Dividends to $BDRIVE holders</span></del> <AmendmentMark n={1} />
                     <span className="arrow">→</span>
                   </div>
                   <div className="flow-item">
@@ -198,8 +200,8 @@ export default function TokenPage() {
                   </div>
                 </div>
                 <p style={{textAlign: 'center', marginTop: '20px', fontSize: '14px', color: 'rgba(255, 255, 255, 0.6)'}}>
-                  Bitcoin Drive enables users to tokenize files, create NFT containers, and trade storage shares,
-                  generating platform fees that contribute to the ecosystem&apos;s sustainability.
+                  <del>Bitcoin Drive enables users to tokenize files, create NFT containers, and trade storage shares,
+                  generating platform fees that contribute to the ecosystem&apos;s sustainability.</del> <AmendmentMark n={1} />
                 </p>
               </div>
             </div>
@@ -281,9 +283,9 @@ export default function TokenPage() {
             <h2>Legal & Regulatory Notice</h2>
             <div className="legal-content">
               <p>
-                <strong>Revenue Sharing Model:</strong> The $BDRIVE token is designed to enable revenue 
+                <del><strong>Revenue Sharing Model:</strong> The $BDRIVE token is designed to enable revenue 
                 sharing with contributors through dividend distributions. Token holders may receive dividends 
-                based on platform revenues from storage subscriptions and platform fees.
+                based on platform revenues from storage subscriptions and platform fees.</del> <AmendmentMark n={1} />
               </p>
               <p>
                 <strong>KYC & Cap Table Requirements:</strong> All token recipients must complete KYC 
@@ -296,14 +298,14 @@ export default function TokenPage() {
                 Tokens are subject to vesting schedules and cannot be freely transferred until conditions are met.
               </p>
               <p>
-                <strong>Trading & Liquidity:</strong> Vested $BDRIVE tokens may become tradable on the 
+                <del><strong>Trading & Liquidity:</strong> Vested $BDRIVE tokens may become tradable on the 
                 Bitcoin Drive platform and associated exchanges after vesting conditions are satisfied. 
-                The company does not guarantee liquidity or price discovery mechanisms.
+                The company does not guarantee liquidity or price discovery mechanisms.</del> <AmendmentMark n={3} />
               </p>
               <p>
-                <strong>$BSHARE Fundraising:</strong> The Bitcoin Corporation LTD intends to issue $BSHARE 
+                <del><strong>$BSHARE Fundraising:</strong> The Bitcoin Corporation LTD intends to issue $BSHARE 
                 tokens as a fundraising mechanism. These tokens will represent participation in the platform&apos;s 
-                success and may be offered through appropriate channels.
+                success and may be offered through appropriate channels.</del> <AmendmentMark n={2} />
               </p>
               <p>
                 By participating in the token ecosystem, you acknowledge that token allocation is discretionary, 
