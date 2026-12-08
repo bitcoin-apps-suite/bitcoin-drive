@@ -19,7 +19,7 @@ export default function TokenPage() {
       
       <div className="token-page">
         <div className="token-container">
-          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading, 'menu labels and pop-up text that described dividend-bearing shares and dividend distribution have been rewritten or removed.']} />
           {/* Hero Section */}
           <section className="token-hero">
             <h1><span style={{color: '#ffffff'}}>The</span> Bitcoin Drive <span style={{color: '#ffffff'}}>Token</span></h1>
